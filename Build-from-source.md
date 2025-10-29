@@ -47,11 +47,6 @@ Get-ChildItem -path ".\src\EmailLibraryDesktop\EmailLibrary\bin\Release\" -Recur
 dotnet restore .\src\EmailLibraryCore\EmailLibrary\EmailLibrary.csproj
 ```
 
-## Build .NET Core project
-```
-dotnet build .\src\EmailLibraryCore\EmailLibrary\EmailLibrary.csproj --configuration Release --no-restore
-```
-
 ## Publish .NET Core project
 ```
 dotnet publish .\src\EmailLibraryCore\EmailLibrary\EmailLibrary.csproj --configuration Release --no-restore --output publish
