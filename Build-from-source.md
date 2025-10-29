@@ -1,5 +1,3 @@
-# Build from source
-
 ### Download Repo as a ZIP
 ```powershell
 Expand-Archive ".\Powershell_Email-Module-main.zip" ".\Powershell_Email-Module-main"
