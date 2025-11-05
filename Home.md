@@ -4,4 +4,4 @@
 
 [Pull Request Template](https://github.com/Brandon-J-Navarro/Powershell_Email-Module/wiki/(Docs)-Pull-Request-Template)
 
-[Adding Integration Tests](https://github.com/Brandon-J-Navarro/Powershell_Email-Module/wiki/(Docs)-CI%E2%80%90and%E2%80%90Adding%E2%80%90Integration%E2%80%90Tests)
+[Adding Integration Tests](https://github.com/Brandon-J-Navarro/Powershell_Email-Module/wiki/(Docs)-CI-and-Adding-Integration-Tests)
